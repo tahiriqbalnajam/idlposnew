@@ -1,0 +1,41 @@
+appId: com.idlpos.app
+productName: IDLPOS
+copyright: Copyright © 2026 IDLPOS Team
+asar: true
+asarUnpack:
+  - '**/node_modules/better-sqlite3/**/*'
+  - '**/node_modules/bcrypt/**/*'
+  - '**/node_modules/escpos/**/*'
+  - '**/node_modules/escpos-usb/**/*'
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist
+  - dist-electron
+  - package.json
+mac:
+  target:
+    - dmg
+  category: public.app-category.business
+  icon: public/icon.png
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: public/icon.png
+linux:
+  target:
+    - AppImage
+  category: Office
+  icon: public/icon.png
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: IDLPOS
+publish:
+  provider: generic
+  url: https://idlpos.example.com/updates

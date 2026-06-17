@@ -1,0 +1,83 @@
+// Override Element Plus defaults for IDLPOS dark POS theme.
+@forward 'element-plus/theme-chalk/src/common/var.scss' with (
+  $colors: (
+    'primary': (
+      'base': #3b82f6,
+    ),
+    'success': (
+      'base': #10b981,
+    ),
+    'warning': (
+      'base': #f59e0b,
+    ),
+    'danger': (
+      'base': #ef4444,
+    ),
+  ),
+  $text-color: (
+    'primary': #f8fafc,
+    'regular': #e2e8f0,
+    'secondary': #94a3b8,
+    'placeholder': #64748b,
+    'disabled': #475569,
+  ),
+  $fill-color: (
+    '': #1e293b,
+    'light': #263449,
+    'lighter': #334155,
+    'extra-light': #0f172a,
+  ),
+  $bg-color: (
+    '': #0f172a,
+    'page': #1e293b,
+    'overlay': #334155,
+  ),
+  $border-color: (
+    '': #334155,
+    'light': #475569,
+    'lighter': #64748b,
+  ),
+  $border-radius: (
+    'base': 6px,
+    'small': 3px,
+    'round': 16px,
+  ),
+  $font-size: (
+    'extra-large': 18px,
+    'large': 16px,
+    'medium': 14px,
+    'base': 13px,
+    'small': 12px,
+    'extra-small': 11px,
+  ),
+  $common-component-size: (
+    'large': 36px,
+    'default': 30px,
+    'small': 26px,
+  ),
+  $button-padding-vertical: (
+    'large': 8px,
+    'default': 6px,
+    'small': 4px,
+  ),
+  $button-padding-horizontal: (
+    'large': 14px,
+    'default': 12px,
+    'small': 8px,
+  ),
+  $input-height: (
+    'large': 36px,
+    'default': 30px,
+    'small': 26px,
+  ),
+  $table-cell-padding: (
+    'large': 10px 0,
+    'default': 6px 0,
+    'small': 4px 0,
+  )
+);
+
+// Ensure dark CSS variables are applied globally.
+html.dark {
+  color-scheme: dark;
+}
